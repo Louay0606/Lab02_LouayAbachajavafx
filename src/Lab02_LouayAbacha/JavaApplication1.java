@@ -4,6 +4,7 @@
  */
 package Lab02_LouayAbacha;
 
+import java.util.Random;
 import javafx.application.Application;
 import javafx.geometry.Pos;
 import javafx.scene.Scene;
@@ -45,6 +46,11 @@ public class JavaApplication1 extends Application {
     Label lblImage = new Label();
     middle.getChildren().add(lblImage);
     root.setCenter(middle);
+    
+    //Random number generator between 1 and 20
+    Random rand = new Random();
+    int randomNum = 101 +rand.nextInt(20);
+    
     
     
     }
