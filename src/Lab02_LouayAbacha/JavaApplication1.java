@@ -13,6 +13,7 @@ import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
+import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 /**
@@ -33,8 +34,19 @@ public class JavaApplication1 extends Application {
     
      BorderPane root = new BorderPane();
      
+    //creating my labels  
     Label lblTop = new Label("Random Game");
+    root.setTop(lblTop);
     Label lblBtm = new Label("Waitin...");
+    root.setBottom(lblBtm);
+    
+    //creating Vbox with image label
+    VBox middle = new VBox();
+    Label lblImage = new Label();
+    middle.getChildren().add(lblImage);
+    root.setCenter(middle);
+    
+    
     }
     
 }
