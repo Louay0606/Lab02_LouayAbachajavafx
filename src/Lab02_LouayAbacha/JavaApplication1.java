@@ -51,6 +51,20 @@ public class JavaApplication1 extends Application {
     Random rand = new Random();
     int randomNum = 101 +rand.nextInt(20);
     
+    //create the filepath for the images
+    String rdmPath = "file:src/" + randomNum +".jpg";
+    
+    Image image = new Image(rdmPath);
+    lblImage.setGraphic(new ImageView(image));
+    
+    
+    //Scene
+    Scene scene = new Scene(root, 250 ,300);
+    PrimaryStage.setTitle("java Games");
+    PrimaryStage.setScene(scene);
+    PrimaryStage.show();
+    
+    
     
     
     }
