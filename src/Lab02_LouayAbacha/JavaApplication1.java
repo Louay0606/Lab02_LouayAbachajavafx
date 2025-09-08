@@ -11,6 +11,7 @@ import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
+import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
 
@@ -30,7 +31,10 @@ public class JavaApplication1 extends Application {
     @Override
     public void start(Stage PrimaryStage) throws Exception {
     
-//   llll
+     BorderPane root = new BorderPane();
+     
+    Label lblTop = new Label("Random Game");
+    Label lblBtm = new Label("Waitin...");
     }
     
 }
