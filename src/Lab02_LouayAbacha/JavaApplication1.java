@@ -38,11 +38,16 @@ public class JavaApplication1 extends Application {
     //creating my labels  
     Label lblTop = new Label("Random Game");
     root.setTop(lblTop);
-    Label lblBtm = new Label("Waitin...");
+    Label lblBtm = new Label("Waiting...");
     root.setBottom(lblBtm);
+    Label lblLeft = new Label(" ");
+    Label lblRight = new Label(" ");
+    root.setLeft(lblLeft);
+    root.setRight(lblRight);
     
     //creating Vbox with image label
     VBox middle = new VBox();
+    middle.setAlignment(Pos.CENTER);
     Label lblImage = new Label();
     middle.getChildren().add(lblImage);
     root.setCenter(middle);
@@ -57,7 +62,7 @@ public class JavaApplication1 extends Application {
     Image image = new Image(rdmPath);
     lblImage.setGraphic(new ImageView(image));
     
-    
+   
     //Scene
     Scene scene = new Scene(root, 250 ,300);
     PrimaryStage.setTitle("java Games");
